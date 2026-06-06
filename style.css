@@ -1,0 +1,120 @@
+/* Importação de fonte moderna */
+@import url('https://googleapis.com');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f3effa; /* Fundo lavanda claro */
+    margin: 0;
+    padding: 10px; /* Menos espaço nas bordas no celular */
+}
+
+.container {
+    max-width: 500px;
+    margin: 10px auto;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(142, 68, 173, 0.1);
+}
+
+/* Ajustes da Logo */
+.logo-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 0;
+}
+
+.logo-img {
+    width: 40px;
+    max-width: 300px;
+    height: auto;
+    border-radius: 50%;
+}
+
+h1 {
+    text-align: center;
+    color: #4a2840;
+    font-size: 22px; /* Tamanho ideal para celular */
+    margin-top: 10px;
+}
+
+h2 {
+    text-align: center;
+    color: #4a2840;
+    font-size: 18px;
+}
+
+.form-agenda {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+/* Inputs maiores para facilitar o toque no celular */
+input, select {
+    width: 100%;
+    padding: 14px; 
+    border: 1px solid #dcd0f0;
+    border-radius: 12px;
+    font-size: 16px; /* Evita que o iPhone dê zoom automático ao focar */
+    outline: none;
+    background-color: #fdfbfe;
+}
+
+input:focus, select:focus {
+    border-color: #b39ddb;
+    box-shadow: 0 0 5px rgba(179, 157, 219, 0.5);
+}
+
+button {
+    width: 100%;
+    padding: 16px;
+    background-color: #b39ddb;
+    color: #ffffff;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #9575cd;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+/* Lista adaptada para telas estreitas */
+li {
+    background: #fdfbfe;
+    border-left: 5px solid #b39ddb;
+    padding: 15px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.02);
+    font-size: 15px;
+}
+
+.btn-deletar {
+    background: #e57373;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    width: auto; /* Não deixa o botão de excluir ocupar a tela toda */
+}
